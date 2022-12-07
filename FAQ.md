@@ -9,10 +9,11 @@ Make sure you **bold** any CDDS@UIUC members on the paper! Also, consider adding
 
 # Someone new joined the group. How do I add them to the group page?
 Make a new Markdown file for them and put it in the `_team` folder. Once there, the easiest thing to do is just duplicate another team member's page and change out information until the individual's page looks right on the website. Also, you're going to have to change the `weight` parameter in the group member's page to maintain the current ordering:
-- Postdocs, listed in alphabetical order,
-- Graduate students, listed in alphabetical order,
-- Undergraduate students, listed in alphabetical order,
-- Alumni, listed in alphabetical order. 
+- Cristi, with `weight: 1`
+- Postdocs, in alphabetical order,
+- Grad students, in alphabetical order,
+- Undergrads, in alphabetical order,
+- Alumni, in alphabetical order.
 
 The new member's CV should go in the `cvs` folder, and their image can go in the `images` folder. Linking these files to their page should be straightforward if you consider other member's pages in the process.
 
