@@ -4,7 +4,7 @@ By: Adam Bauer
 
 OK, so you want to edit the website. There are a few things you need to know. I'm going to say this now: some of this stuff is downright confusing, even once you've worked with it for a while. Certain keywords will apply to a billion different aspects of a given webpage, and how they propagate through the site isn't always clear. So hang in there and accept the weirdness for what it is.
 
-So. Each page on the website is a Markdown file. That means that all the usual rules of Markdown apply. However, at the top of each Markdown file, there are some keywords and phrases, shown here for example on the teams page:
+So. Each page on the website is essentially just a Markdown file that gets processed by some `HTML` scripts. That means that all the usual rules of Markdown apply when you make a new page or edit an existing one. However, at the top of each Markdown file, there are some keywords and phrases, shown here for example on the teams.md page:
 
 ```
 ---
@@ -21,7 +21,7 @@ I refer to this as the "frontmatter" or "preamble" of the page. It basically con
 
 For example, in the above, `title: Group` refers to the title of the page that appears in the little tab on your web browser. `layout: teams` refers to which type of page we're talking about (see the `_layouts` folder for all of them). `permalink: "/group/"` gives the additional link for the webpage, i.e., this webpage will be located at `cdds-at-uiuc.github.io/group/`. `intro_image_absolute: true` says to display the main image (neglected on this page) regardless of web browser page size, and `intro_image_hide_on_mobile: false` says basically "no matter the size of someone's phone, display the main image". (If only we had one.)
 
-Then the rest of the text that follows is what's on the page (not shown above). This is the general layout of every page on the website, and I imagine for most users, this is what's going to need to be futz'd with the most. 
+Then the rest of the text that follows is what's on the page (not shown in the above example). This is the general layout of every page on the website, and I imagine for most users, this is what's going to need to be futz'd with the most. 
 
 # The not-so-basic
 
@@ -33,5 +33,5 @@ If you want to change the overall layout of a page (i.e., what gets displayed wh
 
 If you just want to change the _content_ of a page and not how it looks, generally that's a matter of finding the right Markdown file and editing it.
 
-Everything else will be a matter of poking and prodding around the repo and finding what you need. I'm sorry it's not any simpler than that. I wish it was.
+Everything else will be a matter of poking and prodding around the repo and finding what you need. For example, after a bit of digging, Maile and I figured out how to change the default colors in the site by editing the `style.scss` file in the `assets` directory. I'm sorry it's not any simpler than that. I wish it was.
 
