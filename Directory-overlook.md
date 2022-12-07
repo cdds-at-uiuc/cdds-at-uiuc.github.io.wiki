@@ -1,6 +1,6 @@
 By: Adam Bauer
 
-In this page I'm going to give a general rundown of each directory/folder and what it contains.
+In this page I'm going to give a general rundown of each directory/folder and what it contains. If you're looking for something specific, I'd recommend using the sidebar for navigation, as the list of files shown here is quite long.
 
 # `_classes`
 Contains the Markdown files fore each class on the `Classes` page.
