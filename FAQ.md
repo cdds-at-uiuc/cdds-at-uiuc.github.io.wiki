@@ -30,3 +30,6 @@ Navigate to `_data/features.json` and change the announcements there. Note there
 
 # How do I add a new page with a link in the top right navigation bar?
 You'd do two things. First, you'd make the new Markdown file for your page, determine all its attributes for the frontmatter (probably by duplicating an existing page of the same type) and save it in the main directory. Then, you'd navigate to `/data/menus.yml` and add your menu name to the existing list, in whatever place you want it. Again, copying existing syntax and editing only what you need will be prudent.
+
+# Someone new has been assigned to working on and curating the website. How do I credit them?
+Edit the `woup-grebsite-team.md` file and add their name to the list.
