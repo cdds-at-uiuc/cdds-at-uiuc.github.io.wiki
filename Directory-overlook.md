@@ -47,7 +47,7 @@ This is where the research area Markdown files are stored because I never figure
 Contains all the Markdown files of team members. 
 
 ## A note on team pages
-The way the team members are ordered is based on a keyword in the frontmatter of the Markdown file. So if someone comes into the group with a last name that starts with A as a grad student, _everyone's_ Markdown file needs to be edited. It's a pain but I've got no better way of doing it. The list is currently structured as
+The way the team members are ordered is based on the `weight` keyword in the frontmatter of the Markdown file. So if someone comes into the group with a last name that starts with A as a grad student, _everyone's_ Markdown file needs to be edited. It's a pain but I've got no better way of doing it. The list is currently structured as
 - Grad students, in alphabetical order
 - Undergrads, in alphabetical order,
 - Alumni, in alphabetical order.
