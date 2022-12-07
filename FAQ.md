@@ -18,7 +18,12 @@ Make a new Markdown file for them and put it in the `_team` folder. Once there, 
 The new member's CV should go in the `cvs` folder, and their image can go in the `images` folder. Linking these files to their page should be straightforward if you consider other member's pages in the process.
 
 ## A note on analogous questions
-The same approach as outlined above can be used for addressing "A new research field has been established, how do I make a page for it?", "I'm teaching a new class, how do I make a page for it?", and "I have a new CDDS@UIUC event, how do I make a page for it?". Just make a new Markdown file, duplicate one of the files in the existing directory of interest, and change stuff until it looks good on the site.
+The same approach as outlined above can be used for addressing a number of analogous questions, such as:
+- "A new research field has been established, how do I make a page for it?"
+- "I'm teaching a new class, how do I make a page for it?"
+- "I have a new CDDS@UIUC event, how do I make a page for it?"
+
+Simple: just make a new Markdown file or duplicate one of the files in the existing directory of interest, and change stuff until it looks good on the site.
 
 # How do I change the announcements at the bottom of the home page? 
 Navigate to `_data/features.json` and change the announcements there. Note there should be some template images for each type of announcement; a wad of money for a new grant, a paper for a new publication, a baby for new group members, a microphone for someone giving a talk, and so on, in the `images` directory. If you want to make a new icon, go for it, but **it needs to be a vector image (.svg file) for it to work!**
