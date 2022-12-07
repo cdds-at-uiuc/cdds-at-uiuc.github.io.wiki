@@ -22,3 +22,6 @@ The same approach as outlined above can be used for addressing "A new research f
 
 # How do I change the announcements at the bottom of the home page? 
 Navigate to `_data/features.json` and change the announcements there. Note there should be some template images for each type of announcement; a wad of money for a new grant, a paper for a new publication, a baby for new group members, a microphone for someone giving a talk, and so on, in the `images` directory. If you want to make a new icon, go for it, but **it needs to be a vector image (.svg file) for it to work!**
+
+# How do I add a new page with a link in the top right navigation bar?
+You'd do two things. First, you'd make the new Markdown file for your page, determine all its attributes for the frontmatter (probably by duplicating an existing page of the same type) and save it in the main directory. Then, you'd navigate to `/data/menus.yml` and add your menu name to the existing list, in whatever place you want it. Again, copying existing syntax and editing only what you need will be prudent.
