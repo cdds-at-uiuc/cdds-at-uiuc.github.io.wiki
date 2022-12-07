@@ -1,83 +1,82 @@
 By: Adam Bauer
 
-# Directory/folder overlook
 In this page I'm going to give a general rundown of each directory/folder and what it contains.
 
-## `_classes`
+# `_classes`
 Contains the Markdown files fore each class on the `Classes` page.
 
-## `_data`
+# `_data`
 Contains files that hold information that propagate throughout the site. 
 
-### `contact.yml`
+## `contact.yml`
 Basically contains the information shown in the Contact button.
 
-### `features.json`
+## `features.json`
 Contains the three announcements at the bottom of the home page.
 
-### `menus.yml`
+## `menus.yml`
 Organizes the top navigation bar (links to different pages) as well as the footer with links to the `Home` and `Contact` page (and you could add more if you want here).
 
-### `seo.yml`
+## `seo.yml`
 Contains social information for site developer and little blurb about who developed the site, as well as who in CDDS edited and curated the site.
 
-### `social.json`
+## `social.json`
 Info about group social media.
 
-## `_events`
+# `_events`
 Contains all the Markdown files for the `Events` page.
 
-## `_includes`
+# `_includes`
 Contains a bunch of `html` code for different modules in the site. Not going to try and describe all of them in detail, but I can't imagine a lot of reasons why these would have to be edited in the future, other than...
 
-### `header.html`
+## `header.html`
 Contains header information, as well as the link that clicking on the group logo (i.e., the stylized CDDS@UIUC logo on the top left) sends you to. If we ever switch to a custom domain name, this will need to be changed to the site home page name, because something broke when we ported the site and now the link is hard coded. Sorry! 
 
-## `_layouts` 
+# `_layouts` 
 Contains all the page layouts. Generally, if you want to edit a page, edit the _plural_ version, such as `classes.html`, **not** `class.html`.
 
-## `_sass`
+# `_sass`
 Not even going here. Contains all the nitty gritty, under the hood website stuff. I don't think I've ever edited one of these files. (Though Maile might've in configuring the different colors of the website. Ask her.)
 
 For example, if you wanted to edit the font size in one of the announcements on the homepage (I think) you'd go to `/_sass/components/_feature.scss` and change the font size directly there.
 
-## `_services`
+# `_services`
 This is where the research area Markdown files are stored because I never figured out how to change the name of the folder and have the research webpage recognize the change! 
 
-## `_team`
+# `_team`
 Contains all the Markdown files of team members. 
 
-### A note on team pages
+## A note on team pages
 The way the team members are ordered is based on a keyword in the frontmatter of the Markdown file. So if someone comes into the group with a last name that starts with A as a grad student, _everyone's_ Markdown file needs to be edited. It's a pain but I've got no better way of doing it. The list is currently structured as
 - Grad students, in alphabetical order
 - Undergrads, in alphabetical order,
 - Alumni, in alphabetical order.
 
-## `.vscode`
+# `.vscode`
 Contains presets that I guess my Visual Studio Code made without my permission. Oh well!
 
-## `assets`
+# `assets`
 Contains external files that are important for the site to render.
 
-### `css`
+## `css`
 In this folder resides `style.scss`. Edit with care. This file contains all the information about colors, links, fonts, and so on in the site. (If you have questions about how to change this, I'd recommend asking Maile.)
 
-### `fonts`
+## `fonts`
 Contains font files, which are apparently `.woff2` files.
 
-### `js`
+## `js`
 Contains one single Java file. I haven't the foggiest what it does.
 
-## `cvs`
+# `cvs`
 Contains everyone's CV.
 
-## `images`
+# `images`
 Contains a variety of images.
 
-## `posters`
+# `posters`
 Contains group member posters.
 
-## `syllabi`
+# `syllabi`
 Contains syllabi for classes pages. (Noticing a trend?)
 
 
