@@ -36,9 +36,13 @@ Contains header information, as well as the link that clicking on the group logo
 Contains all the page layouts. Generally, if you want to edit a page, edit the _plural_ version, such as `classes.html`, **not** `class.html`.
 
 # `_sass`
-Not even going here. Contains all the nitty gritty, under the hood website stuff. I don't think I've ever edited one of these files. (Though Maile might've in configuring the different colors of the website. Ask her.)
+Any graphical changes can be made here, from changing image sizes to colors. If something you added looks strange, try looking up the variable name for what you edited in the _sass files and you may be able to make any changes there.
 
-For example, if you wanted to edit the font size in one of the announcements on the homepage (I think) you'd go to `/_sass/components/_feature.scss` and change the font size directly there.
+_pages has page specific things (especially important for the group page and editing how everyone's profiles look there).
+
+components has general code for components that are all over the website, like buttons, headers, and titles.
+
+For example, if you wanted to edit the font size in one of the buttons on the homepage you'd go to `/_sass/components/_buttons.scss` and change the font size directly there.
 
 # `_services`
 This is where the research area Markdown files are stored because I never figured out how to change the name of the folder and have the research webpage recognize the change! 
