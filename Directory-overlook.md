@@ -79,6 +79,8 @@ Contains everyone's CV.
 # `images`
 Contains a variety of images.
 
+team has everyone's profile picture, standardized to be 500 x 500 pixels and saved as pngs. They are mostly transparent, although yours doesn't have to be! 
+
 # `posters`
 Contains group member posters.
 
